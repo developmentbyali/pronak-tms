@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "data": {
+        "id": "u1",
+        "username": "admin",
+        "password": "",
+        "roleId": "r_admin",
+        "status": "Aktif",
+        "name": "Admin"
+      }
+    }
+  ],
+  "roles": [
+    {
+      "id": "r_admin",
+      "data": {
+        "id": "r_admin",
+        "name": "Administrator",
+        "permissions": [
+          "*"
+        ]
+      }
+    }
+  ],
+  "loads": [
+    {
+      "id": "load1",
+      "data": {
+        "id": "load1",
+        "loadNumber": "L-1001",
+        "createdAt": "2025-09-21T00:00:00Z",
+        "status": "Bekliyor",
+        "price": 1000,
+        "currency": "TRY"
+      }
+    }
+  ]
+}

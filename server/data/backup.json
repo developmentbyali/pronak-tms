@@ -1,0 +1,11 @@
+{
+  "tms_users": [
+    { "id": "u1", "username": "admin", "password": "" , "roleId": "r_admin", "status": "Aktif", "name": "Admin" }
+  ],
+  "tms_roles": [
+    { "id": "r_admin", "name": "Administrator", "permissions": ["*"] }
+  ],
+  "tms_loads": [
+    { "id": "load1", "loadNumber": "L-1001", "createdAt": "2025-09-21T00:00:00Z", "status": "Bekliyor", "price": 1000, "currency": "TRY" }
+  ]
+}
